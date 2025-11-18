@@ -1,0 +1,22 @@
+
+
+Propuesta Proyecto Final: Segmentación automática de diatomeas en muestras de agua mediante Inteligencia Artificial
+
+Estudiante: Oscar Vergara
+
+Descripción: La identificación de distintos organismos microscópicos en una muestra de agua se basa en distintas
+características morfológicas, como tamaño, color, elementos internos, o formas. El tiempo y el grado de acierto en
+dicha identificación depende, en gran medida del conocimiento práctico y la experiencia del identificador. Con el fin
+de automatizar este proceso se propone un modelo de inteligencia artificial entrenado, mediante un repositorio de
+fotografías al microscopio de diatomeas, capaz de identificar diatomeas de forma igual, o más eficiente, que un
+profesional del área.
+
+#Se aceptan cambios en el elemento a evaluar, en caso de que diversidad de forma de diatomeas sea muy complejo
+
+#posibles alternativas: pellets fecales, cocolitofóridos, dinoflagelados
+
+#importante: el proyecto se plantea por el acceso a múltiples repositorios de fotografías de fitoplancton por
+#el curso BIO295 (y posiblemente BIO296). 
+
+
+#Queda pendiente plantear planificación paso a paso!
